@@ -41,7 +41,7 @@
             android:layout_weight="1"
             android:backgroundTint="@color/white"
             android:layout_margin="8dp"
-
+            android:onClick="wybierzKolorOk"
             />
 
         <Button
@@ -82,7 +82,10 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:backgroundTint="#e30303"
-            android:layout_margin="8dp"/>
+            android:layout_margin="8dp"
+            android:onClick="wybierzKolorOk"
+            />
+
 
         <Button
             android:id="@+id/button6"
