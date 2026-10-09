@@ -1,5 +1,7 @@
 package com.example.a0910;
 
+import static android.view.View.INVISIBLE;
+
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Toast;
@@ -26,5 +28,9 @@ public class MainActivity extends AppCompatActivity {
 
     public void wybierzKolorOk(View view) {
         Toast.makeText(this, "To jest kolor flagi Polskiej.", Toast.LENGTH_SHORT).show();
+    }
+
+    public void wybierzKolorNieOk(View view) {
+        view.setVisibility(INVISIBLE);
     }
 }

@@ -51,6 +51,7 @@
             android:layout_weight="1"
             android:backgroundTint="#e0d900"
             android:layout_margin="8dp"
+            android:onClick="wybierzKolorNieOk"
             />
 
         <Button
@@ -60,6 +61,7 @@
             android:layout_weight="1"
             android:backgroundTint="#3dff00"
             android:layout_margin="8dp"
+            android:onClick="wybierzKolorNieOk"
             />
     </LinearLayout>
 
@@ -74,7 +76,8 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:backgroundTint="#ff7200"
-            android:layout_margin="8dp"/>
+            android:layout_margin="8dp"
+            android:onClick="wybierzKolorNieOk"/>
 
         <Button
             android:id="@+id/button5"
@@ -93,8 +96,8 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:backgroundTint="#0014ff"
-
-            android:layout_margin="8dp"/>
+            android:layout_margin="8dp"
+            android:onClick="wybierzKolorNieOk"/>
     </LinearLayout>
 
 </LinearLayout>
