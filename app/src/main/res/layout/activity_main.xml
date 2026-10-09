@@ -23,7 +23,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_margin="16dp"
-        android:background="#005080"
+        android:background="@color/tlo_napisu"
         android:padding="8dp"
         android:text="Wybierz kolory, których nie ma w fladze Polski:"
         android:textAlignment="center"
@@ -50,7 +50,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:backgroundTint="#e0d900"
+            android:backgroundTint="@color/zolty"
             android:layout_margin="8dp"
             android:onClick="wybierzKolorNieOk"
             />
@@ -60,7 +60,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:backgroundTint="#3dff00"
+            android:backgroundTint="@color/zielony"
             android:layout_margin="8dp"
             android:onClick="wybierzKolorNieOk"
             />
@@ -76,7 +76,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:backgroundTint="#ff7200"
+            android:backgroundTint="@color/pomaranczowy"
             android:layout_margin="8dp"
             android:onClick="wybierzKolorNieOk"/>
 
@@ -85,7 +85,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:backgroundTint="#e30303"
+            android:backgroundTint="@color/czerwony"
             android:layout_margin="8dp"
             android:onClick="wybierzKolorOk"
             />
@@ -96,7 +96,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:backgroundTint="#0014ff"
+            android:backgroundTint="@color/niebieski"
             android:layout_margin="8dp"
             android:onClick="wybierzKolorNieOk"/>
     </LinearLayout>

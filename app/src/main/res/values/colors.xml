@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="tlo_napisu">#005080</color>
+    <color name="zolty">#e0d900</color>
+    <color name="zielony">#3dff00</color>
+    <color name="pomaranczowy">#ff7200</color>
+    <color name="czerwony">#e30303</color>
+    <color name="niebieski">#0014ff</color>
 </resources>
